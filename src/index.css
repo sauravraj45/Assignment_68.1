@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+
+
+
+
+
+  /* npm create vite@latest
+  npm install
+  npm install -D autoprefixer postcss
+  npm install -D tailwindcss@3 postcss auto-prefixer
+  npx tailwindcss init -p */
